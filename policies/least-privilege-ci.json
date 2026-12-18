@@ -1,0 +1,11 @@
+{
+  "Version": "2012-10-17",
+  "Statement": [
+    {
+      "Sid": "DescribeOnlyForDeploys",
+      "Effect": "Allow",
+      "Action": ["ec2:DescribeInstances", "ec2:DescribeSecurityGroups", "sts:GetCallerIdentity"],
+      "Resource": "*"
+    }
+  ]
+}

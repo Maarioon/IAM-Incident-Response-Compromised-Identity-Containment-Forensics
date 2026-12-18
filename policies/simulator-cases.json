@@ -1,0 +1,5 @@
+{
+  "principal": "ci-deploy-bot",
+  "expect_allowed": ["ec2:DescribeInstances", "sts:GetCallerIdentity"],
+  "expect_denied": ["iam:CreateUser", "iam:AttachUserPolicy", "ec2:RunInstances", "ec2:TerminateInstances"]
+}
